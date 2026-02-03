@@ -1,12 +1,12 @@
-# ♟️ Proyecto Ajedrez Online
+# Proyecto Ajedrez Online
 
 Aplicación web de ajedrez en tiempo real que permite a los usuarios jugar partidas multijugador online con comunicación en tiempo real.
 
-## 📋 Descripción
+## Descripción
 
 Este proyecto implementa una plataforma de ajedrez online completa con funcionalidades de juego multijugador en tiempo real. La aplicación está construida con una arquitectura cliente-servidor, utilizando tecnologías modernas web para proporcionar una experiencia de juego fluida e interactiva.
 
-## ✨ Características
+## Características
 
 - 🎮 Juego de ajedrez multijugador en tiempo real
 - 🔄 Comunicación bidireccional mediante WebSockets
@@ -15,7 +15,7 @@ Este proyecto implementa una plataforma de ajedrez online completa con funcional
 - 📊 Visualización del tablero en tiempo real
 - 🐳 Despliegue simplificado con Docker
 
-## 🏗️ Arquitectura
+## Arquitectura
 
 El proyecto está dividido en dos componentes principales:
 
@@ -37,7 +37,7 @@ proyecto-ajedrez-online/
 - Validación de movimientos
 - Sincronización entre jugadores
 
-## 🚀 Instalación
+## Instalación
 
 ### Requisitos Previos
 
@@ -98,7 +98,7 @@ npm install
 npm start
 ```
 
-## 🎮 Uso
+## Uso
 
 1. Abre la aplicación en tu navegador
 2. Espera a que otro jugador se conecte o comparte el enlace con un amigo
@@ -106,7 +106,7 @@ npm start
 4. Haz clic en una pieza para seleccionarla y luego en la casilla de destino
 5. Turna con tu oponente hasta finalizar la partida
 
-## 🛠️ Tecnologías Utilizadas
+## Tecnologías Utilizadas
 
 ### Frontend
 - HTML5
