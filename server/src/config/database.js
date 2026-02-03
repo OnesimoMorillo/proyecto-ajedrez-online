@@ -1,6 +1,6 @@
 const { Sequelize } = require('sequelize');
 
-// Usamos las variables de entorno para no dejar contraseñas en el código
+// Configura la base de datos con la variables de entorno
 const sequelize = new Sequelize(
     process.env.DB_NAME,
     process.env.DB_USER,
@@ -8,7 +8,7 @@ const sequelize = new Sequelize(
     {
         host: process.env.DB_HOST,
         dialect: 'postgres',
-        logging: false, // Ponlo en true si quieres ver cada consulta SQL en la consola
+        logging: false,
     }
 );
 

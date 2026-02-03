@@ -10,9 +10,9 @@ const User = sequelize.define('User', {
     username: {
         type: DataTypes.STRING,
         allowNull: false,
-        unique: true, // No puede haber dos usuarios con el mismo nombre
+        unique: true,
         validate: {
-            len: [3, 20] // Longitud entre 3 y 20 caracteres
+            len: [3, 20] 
         }
     },
     email: {
@@ -26,9 +26,7 @@ const User = sequelize.define('User', {
     password: {
         type: DataTypes.STRING,
         allowNull: false
-        // Aquí se guardará la contraseña ENCRIPTADA (hash)
     },
-    // Estadísticas básicas (RF-019)
     gamesPlayed: {
         type: DataTypes.INTEGER,
         defaultValue: 0
@@ -38,7 +36,7 @@ const User = sequelize.define('User', {
         defaultValue: 0
     }
 }, {
-    timestamps: true // Crea automáticamente createdAt y updatedAt
+    timestamps: true
 });
 
 module.exports = User;

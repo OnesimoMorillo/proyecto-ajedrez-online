@@ -2,9 +2,8 @@ const express = require('express');
 const cors = require('cors');
 const morgan = require('morgan');
 
-// NUEVO: Importar las rutas de autenticación
 const authRoutes = require('./routes/auth.routes'); 
-const roomRoutes = require('./routes/room.routes'); // NUEVO
+const roomRoutes = require('./routes/room.routes');
 
 const app = express();
 
@@ -21,10 +20,8 @@ app.get('/', (req, res) => {
     });
 });
 
-// NUEVO: Usar las rutas de autenticación
-// Todas las rutas en authRoutes tendrán el prefijo /api/auth
-// Ejemplo final: http://localhost:3000/api/auth/register
+
 app.use('/api/auth', authRoutes); 
-app.use('/api/rooms', roomRoutes); // NUEVO
+app.use('/api/rooms', roomRoutes);
 
 module.exports = app;

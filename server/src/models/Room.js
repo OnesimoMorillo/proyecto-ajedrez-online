@@ -12,15 +12,15 @@ const Room = sequelize.define('Room', {
         allowNull: false,
         unique: true // Ejemplo: "chess-Room-8392"
     },
-    // Jugador Blancas (Host)
+    // Jugador Blancas
     whitePlayerId: {
         type: DataTypes.INTEGER,
-        allowNull: true // Puede estar vacío al inicio si definimos lógica diferente, pero por ahora el creador es blancas
+        allowNull: true
     },
-    // Jugador Negras (Oponente)
+    // Jugador Negras
     blackPlayerId: {
         type: DataTypes.INTEGER,
-        allowNull: true // Vacío hasta que alguien se una
+        allowNull: true
     },
     status: {
         type: DataTypes.ENUM('waiting', 'playing', 'finished'),

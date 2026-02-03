@@ -1,6 +1,6 @@
 import { useState } from 'react';
-import { Link, useNavigate } from 'react-router-dom'; // Importar useNavigate
-import api from '../services/api'; // Importar nuestra api
+import { Link, useNavigate } from 'react-router-dom';
+import api from '../services/api';
 
 const Login = () => {
   const navigate = useNavigate(); // Hook para redirigir
@@ -26,7 +26,7 @@ const Login = () => {
       .then((response) => {
         // 1. Guardar el token en el navegador
         localStorage.setItem('token', response.data.token);
-        localStorage.setItem('user', JSON.stringify(response.data.user)); // Opcional: guardar datos del usuario
+        localStorage.setItem('user', JSON.stringify(response.data.user));
         
         // 2. Redirigir al Lobby
         console.log('Login exitoso:', response.data);
@@ -36,7 +36,7 @@ const Login = () => {
         // Manejar errores
         console.error('Error de login:', err);
         if (err.response) {
-          setError(err.response.data.message); // Mensaje del servidor (ej: "Contraseña incorrecta")
+          setError(err.response.data.message); // Mensaje del servidor
         } else {
           setError('Error al conectar con el servidor');
         }

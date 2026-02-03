@@ -31,12 +31,12 @@ const Register = () => {
         localStorage.setItem('user', JSON.stringify(response.data.user));
         
         console.log('Registro exitoso:', response.data);
-        navigate('/lobby'); // ¡Directo al juego!
+        navigate('/lobby'); // Redirigir al Lobby
       })
       .catch((err) => {
         console.error('Error de registro:', err);
         if (err.response) {
-            // Mensajes como "El usuario ya existe"
+            // Mostrar mensaje de error del servidor en caso de fallo
             setError(err.response.data.message); 
         } else {
             setError('Error al conectar con el servidor');

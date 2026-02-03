@@ -16,7 +16,7 @@ const GameRoom = () => {
     const [myId, setMyId] = useState(null);
     const [gameOverData, setGameOverData] = useState(null);
 
-    // 1. Cargar datos
+    // Cargar datos en caso de recarga de página
     useEffect(() => {
         const fetchRoomData = async () => {
             try {
@@ -37,7 +37,7 @@ const GameRoom = () => {
         fetchRoomData();
     }, [roomId, navigate]);
 
-    // 2. Sockets
+    // Sockets
     useEffect(() => {
         if (!myColor) return;
 
@@ -59,9 +59,7 @@ const GameRoom = () => {
         };
     }, [roomId, myColor]);
 
-    // --- CORRECCIÓN AQUÍ ---
     const checkGameOver = (gameInstance) => {
-        // En v0.13.4 se llama .game_over()
         if (gameInstance.game_over()) { 
             let reason = '';
             let winnerId = null;
@@ -154,7 +152,7 @@ const GameRoom = () => {
                         {game.turn() === 'w' ? 'BLANCAS' : 'NEGRAS'}
                     </span>
                 </p>
-                {/* En v0.13.4 usamos .in_check() */}
+                {}
                 {game.in_check() && <p className="text-red-500 font-bold animate-pulse">¡JAQUE!</p>}
             </div>
         </div>
