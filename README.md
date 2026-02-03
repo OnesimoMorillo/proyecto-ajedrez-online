@@ -1,6 +1,8 @@
 # Proyecto Ajedrez Online
 
 Aplicación web de ajedrez en tiempo real que permite a los usuarios jugar partidas multijugador online con comunicación en tiempo real.
+El proyecto completo ha sido desarrollado desde 0 y se ha hecho uso de los servidores proporcionados por la Universidad de Sevilla
+para el despliegue del servicio.
 
 ## Descripción
 
